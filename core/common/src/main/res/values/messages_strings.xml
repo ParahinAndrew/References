@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="error_error">Произошла ошибка попробуйте позже</string>
+    <string name="error_server">Ошибка на стороне сервера, попробуйте позже</string>
+    <string name="error_network">Ошибка подключения к интернету</string>
+
+    <!-- Login -->
+    <string name="error_registration">Пользователь с такой почтой уже существует</string>
+    <string name="error_authenticate">Пользователь с такой почтой не существует</string>
+
+
+</resources>

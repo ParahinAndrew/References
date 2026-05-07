@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_2">Незаменимый помощник</string>
+    <string name="onboarding_desc_2">
+        Пользователь выбирает — нейросеть делает.\nЗагрузите изображение и выберите желаемый стиль или эффект
+    </string>
+
+    <string name="onboarding_title_3">Простой интерфейс</string>
+    <string name="onboarding_desc_3">
+        Изменяйте изображения и настраивайте параметры обработки без лишних проблем
+    </string>
+
+
+    <!-- Login -->
+    <string name="login_screen_title">Зарегистрируйтесь,\nчтобы продолжить</string>
+    <string name="login_with_email">Продолжить с email</string>
+    <string name="login_with_google">Продолжить с Google</string>
+    <string name="already_have_account">Уже есть аккаунт?</string>
+    <string name="login">Войти</string>
+
+    <!-- Auth -->
+    <string name="auth_screen_title">Авторизация по email</string>
+    <string name="auth_screen_subtitle">Заполните простую форму\nдля авторизации</string>
+    <string name="auth_screen_email_placeholder">Ваш email</string>
+    <string name="auth_screen_password_placeholder">Пароль</string>
+    <string name="auth_screen_login_button">Войти</string>
+    <string name="auth_screen_no_account">Нет аккаунта?</string>
+    <string name="auth_screen_register">Зарегистрироваться</string>
+
+    <!-- Reg -->
+    <string name="reg_screen_title">Регистрация по email</string>
+    <string name="reg_screen_subtitle">Заполните простую форму\nдля регистрации</string>
+    <string name="reg_screen_email_placeholder">Ваш email</string>
+    <string name="reg_screen_password_placeholder">Пароль</string>
+    <string name="reg_screen_register_button">Зарегистрироваться</string>
+    <string name="reg_screen_already_have_account">Уже есть аккаунт?</string>
+    <string name="reg_screen_login">Войти</string>
+
+
+    <!-- Main -->
+    <string name="variant_generate_images_title">Генерация изображений</string>
+    <string name="variant_generate_images_subtitle">Создавайте уникальные изображения\nпо текстовому запросу за секунды</string>
+
+    <string name="variant_enhance_quality_title">Улучшение качества</string>
+    <string name="variant_enhance_quality_subtitle">Усовершенствуйте качество\nи детали вашего изображения</string>
+
+    <string name="variant_generate_backgrounds_title">Создание фонов и контента</string>
+    <string name="variant_generate_backgrounds_subtitle">Генерируйте уникальные фоны и элементы для ваших изображений</string>
+
+    <string name="variant_remove_objects_title">Удаление объектов</string>
+    <string name="variant_remove_objects_subtitle">Удаляйте нежелательные объекты\nили людей с фотографий</string>
+
+    <string name="variant_change_faces_title">Изменение лиц</string>
+    <string name="variant_change_faces_subtitle">Меняйте черты лица на фотографиях, включая выражение и причёску</string>
+
+    <string name="variant_style_image_title">Стилизация изображения</string>
+    <string name="variant_style_image_subtitle">Применяйте различные художественные стили к вашим фотографиям</string>
+
+
+</resources>
